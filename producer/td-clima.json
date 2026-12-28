@@ -1,0 +1,86 @@
+{
+  "@context": [
+    "https://www.w3.org/2022/wot/td/v1.1",
+    { "saref": "https://saref.etsi.org/core/" }
+  ],
+
+  "@type": ["Thing", "saref:Sensor"],
+  "id": "urn:dev:wot:agri:clima-01",
+  "title": "Sensor de Clima",
+  "description": "Monitorização da temperatura, humidade do ar e deteção de chuva.",
+
+  "security": ["nosec_sc"],
+  "securityDefinitions": {
+    "nosec_sc": { "scheme": "nosec" }
+  },
+
+  "base": "http://producer:3001",
+
+  "properties": {
+    "temperaturaAr": {
+      "title": "Temperatura do Ar",
+      "description": "Temperatura ambiente em graus Celsius.",
+      "type": "number",
+      "unit": "°C",
+      "readOnly": true,
+      "forms": [
+        {
+          "href": "http://backend:3000/api/sensores",
+          "contentType": "application/json",
+          "op": ["readproperty"]
+        }
+      ]
+    },
+
+    "humidadeAr": {
+      "title": "Humidade do Ar",
+      "description": "Humidade relativa do ar em percentagem.",
+      "type": "number",
+      "unit": "%",
+      "readOnly": true,
+      "forms": [
+        {
+          "href": "http://backend:3000/api/sensores",
+          "contentType": "application/json",
+          "op": ["readproperty"]
+        }
+      ]
+    },
+
+    "chuva": {
+      "title": "Intensidade de Chuva",
+      "description": "Valor do sensor de chuva.",
+      "type": "number",
+      "readOnly": true,
+      "forms": [
+        {
+          "href": "http://backend:3000/api/sensores",
+          "contentType": "application/json",
+          "op": ["readproperty"]
+        }
+      ]
+    }
+  },
+
+  "events": {
+    "chuvaDetectada": {
+      "title": "Chuva Detectada",
+      "description": "Evento emitido quando o sensor detecta chuva.",
+      "data": {
+        "type": "object",
+        "properties": {
+          "intensidade": { "type": "number" },
+          "timestamp": { "type": "string" }
+        }
+      },
+      "forms": [
+        {
+          "href": "http://backend:3000/events",
+          "subprotocol": "sse",
+          "contentType": "text/event-stream",
+          "op": ["subscribeevent"]
+        }
+      ]
+    }
+  }
+}

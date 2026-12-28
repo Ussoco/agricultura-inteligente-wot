@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Controlo — Agricultura Inteligente</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<div class="app">
+
+  <!-- ============================
+       BARRA LATERAL
+       ============================ -->
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-mark">⏃</span>
+      <div>
+        <p class="brand-title">Agricultura Inteligente</p>
+        <p class="brand-sub">Web das Coisas · IPBeja</p>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="index.html" class="nav-item">Painel</a>
+      <a href="historico.html" class="nav-item">Histórico</a>
+      <a href="controlo.html" class="nav-item active">Controlo</a>
+      <a href="utilizadores.html" class="nav-item">Utilizadores</a>
+    </nav>
+
+    <div class="session" id="session-box">
+      <p class="session-label">Sessão</p>
+      <p id="session-user" class="session-user">não autenticado</p>
+      <button id="btn-logout" class="btn-ghost" hidden>Terminar sessão</button>
+    </div>
+  </aside>
+
+  <!-- ============================
+       CONTEÚDO PRINCIPAL
+       ============================ -->
+  <main class="main">
+
+    <header class="topbar">
+      <div>
+        <h1>Controlo de atuadores</h1>
+        <p class="muted">Define o modo de funcionamento e o estado de cada atuador</p>
+      </div>
+    </header>
+
+    <!-- Aviso se não autenticado -->
+    <div id="aviso-permissao" class="card" hidden>
+      <p class="muted">Precisas de iniciar sessão para controlar os atuadores. Vai ao <a href="index.html">Painel</a> para entrares.</p>
+    </div>
+
+    <!-- Conteúdo principal -->
+    <div id="conteudo-controlo" hidden>
+
+      <section class="grid-split">
+
+        <!-- ============================
+             BOMBA
+             ============================ -->
+        <article class="card">
+          <div class="card-header">
+            <h2>Bomba</h2>
+            <span class="badge" id="bomba-badge">—</span>
+          </div>
+
+          <p class="muted small">Modo atual: <strong id="bomba-modo">—</strong></p>
+
+          <div class="actuator-row">
+            <button class="btn-primary" id="btn-bomba-on">Ligar</button>
+            <button class="btn-secondary" id="btn-bomba-off">Desligar</button>
+          </div>
+
+          <div class="actuator-row" style="margin-top: 8px;">
+            <button class="btn-secondary" id="btn-bomba-auto">Modo automático</button>
+            <button class="btn-secondary" id="btn-bomba-manual">Modo manual</button>
+          </div>
+
+          <p class="muted small" id="bomba-meta">—</p>
+        </article>
+
+        <!-- ============================
+             BUZZER
+             ============================ -->
+        <article class="card">
+          <div class="card-header">
+            <h2>Buzzer</h2>
+            <span class="badge" id="buzzer-badge">—</span>
+          </div>
+
+          <p class="muted small">Modo atual: <strong id="buzzer-modo">—</strong></p>
+
+          <div class="actuator-row">
+            <button class="btn-primary" id="btn-buzzer-on">Ligar</button>
+            <button class="btn-secondary" id="btn-buzzer-off">Desligar</button>
+          </div>
+
+          <div class="actuator-row" style="margin-top: 8px;">
+            <button class="btn-secondary" id="btn-buzzer-auto">Modo automático</button>
+            <button class="btn-secondary" id="btn-buzzer-manual">Modo manual</button>
+          </div>
+
+          <p class="muted small" id="buzzer-meta">—</p>
+        </article>
+
+      </section>
+
+      <!-- ============================
+           ALERTAS RECENTES
+           ============================ -->
+      <section class="card" style="margin-top: 20px;">
+        <div class="card-header">
+          <h2>Alertas recentes</h2>
+        </div>
+
+        <ul class="alert-list" id="alert-list">
+          <li class="muted small">Sem alertas no momento.</li>
+        </ul>
+      </section>
+
+    </div>
+
+  </main>
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/controlo.js"></script>
+
+</body>
+</html>

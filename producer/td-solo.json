@@ -1,0 +1,73 @@
+{
+  "@context": [
+    "https://www.w3.org/2022/wot/td/v1.1",
+    { "saref": "https://saref.etsi.org/core/" }
+  ],
+
+  "@type": ["Thing", "saref:Sensor"],
+  "id": "urn:dev:wot:agri:solo-01",
+  "title": "Sensor de Solo",
+  "description": "Monitorização da humidade e temperatura do solo para irrigação inteligente.",
+
+  "security": ["nosec_sc"],
+  "securityDefinitions": {
+    "nosec_sc": { "scheme": "nosec" }
+  },
+
+  "base": "http://producer:3001",
+
+  "properties": {
+    "humidadeSolo": {
+      "title": "Humidade do Solo",
+      "description": "Percentagem de humidade do solo.",
+      "type": "number",
+      "unit": "%",
+      "readOnly": true,
+      "forms": [
+        {
+          "href": "http://backend:3000/api/sensores",
+          "contentType": "application/json",
+          "op": ["readproperty"]
+        }
+      ]
+    },
+
+    "temperaturaSolo": {
+      "title": "Temperatura do Solo",
+      "description": "Temperatura do solo em graus Celsius.",
+      "type": "number",
+      "unit": "°C",
+      "readOnly": true,
+      "forms": [
+        {
+          "href": "http://backend:3000/api/sensores",
+          "contentType": "application/json",
+          "op": ["readproperty"]
+        }
+      ]
+    }
+  },
+
+  "events": {
+    "soloSeco": {
+      "title": "Solo Seco",
+      "description": "Evento emitido quando a humidade do solo está abaixo do limite.",
+      "data": {
+        "type": "object",
+        "properties": {
+          "humidadeSolo": { "type": "number" },
+          "limiteMinimo": { "type": "number" },
+          "timestamp": { "type": "string" }
+        }
+      },
+      "forms": [
+        {
+          "href": "http://backend:3000/events",
+          "subprotocol": "sse",
+          "contentType": "text/event-stream",
+          "op": ["subscribeevent"]
+        }
+      ]
+    }
+  }
+}

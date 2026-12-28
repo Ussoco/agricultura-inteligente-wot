@@ -1,0 +1,80 @@
+services:
+
+  broker:
+    image: eclipse-mosquitto:2
+    container_name: agri-broker
+    restart: always
+    ports:
+      - "1883:1883"
+      - "9001:9001"
+    volumes:
+      - ./broker/mosquitto.conf:/mosquitto/config/mosquitto.conf
+      - ./broker/data:/mosquitto/data
+      - ./broker/log:/mosquitto/log
+    networks:
+      - agri-net
+
+  thing-directory:
+    build: ./thing-directory
+    container_name: agri-directory
+    restart: always
+    ports:
+      - "8080:8080"
+    networks:
+      - agri-net
+
+  backend:
+    build: ./backend
+    container_name: agri-backend
+    restart: always
+    ports:
+      - "3000:3000"
+    environment:
+      - MQTT_BROKER=mqtt://broker:1883
+      - DB_PATH=/data/agri.db
+      - JWT_SECRET=wot_agri_ipbeja_2026_secret
+    volumes:
+      - agri-db:/data
+    depends_on:
+      - broker
+      - thing-directory
+    networks:
+      - agri-net
+
+  # Producer WoT (node-wot / Eclipse Thingweb)
+  # Expõe a Thing composta a partir das TDs granulares,
+  # com leitura/atuação real delegada no backend REST.
+  producer:
+    build: ./producer
+    container_name: agri-producer
+    restart: always
+    ports:
+      - "3001:3001"
+    environment:
+      - WOT_PORT=3001
+      - WOT_HOSTNAME=producer
+      - BACKEND_URL=http://backend:3000
+    depends_on:
+      - backend
+    networks:
+      - agri-net
+
+  # Consumer WoT (node-wot / Eclipse Thingweb).
+  consumer:
+    build: ./backend
+    container_name: agri-consumer
+    command: ["node", "consumer.js"]
+    restart: on-failure
+    environment:
+      - PRODUCER_TD_URL=http://producer:3001/estacao_agricola_inteligente
+    depends_on:
+      - producer
+    networks:
+      - agri-net
+
+volumes:
+  agri-db:
+
+networks:
+  agri-net:
+    driver: bridge

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agricultura Inteligente — Dashboard</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<div class="app">
+
+  <!-- ============================
+       BARRA LATERAL
+       ============================ -->
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-mark">⏃</span>
+      <div>
+        <p class="brand-title">Agricultura Inteligente</p>
+        <p class="brand-sub">Web das Coisas · IPBeja</p>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="index.html" class="nav-item active">Painel</a>
+      <a href="historico.html" class="nav-item">Histórico</a>
+      <a href="controlo.html" class="nav-item">Controlo</a>
+      <a href="utilizadores.html" class="nav-item">Utilizadores</a>
+    </nav>
+
+    <div class="session" id="session-box">
+      <p class="session-label">Sessão</p>
+      <p id="session-user" class="session-user">não autenticado</p>
+      <button id="btn-logout" class="btn-ghost" hidden>Terminar sessão</button>
+    </div>
+  </aside>
+
+  <!-- ============================
+       CONTEÚDO PRINCIPAL
+       ============================ -->
+  <main class="main">
+
+    <!-- Topbar -->
+    <header class="topbar">
+      <div>
+        <h1>Painel de monitorização</h1>
+        <p class="muted">Estado atual dos sensores e do sistema de rega</p>
+      </div>
+
+      <div class="topbar-status">
+        <span class="dot" id="conn-dot"></span>
+        <span id="conn-label">a ligar...</span>
+      </div>
+    </header>
+
+    <!-- ============================
+         LOGIN
+         ============================ -->
+    <section class="card login-card" id="login-card">
+      <h2>Iniciar sessão</h2>
+      <p class="muted">Autentica-te para veres os dados em tempo real.</p>
+
+      <div class="setup-box" id="setup-box">
+        <p class="muted small">Primeira utilização? Cria o utilizador administrador antes de entrares.</p>
+        <button type="button" class="btn-secondary" id="btn-criar-admin">Criar utilizador admin@agri.pt</button>
+        <p id="setup-feedback" class="feedback"></p>
+      </div>
+
+      <form id="login-form" class="login-form">
+        <label>Email
+          <input type="email" id="login-email" value="admin@agri.pt" required>
+        </label>
+
+        <label>Palavra-passe
+          <input type="password" id="login-password" value="admin123" required>
+        </label>
+
+        <button type="submit" class="btn-primary">Entrar</button>
+        <p id="login-feedback" class="feedback"></p>
+      </form>
+    </section>
+
+    <!-- ============================
+         DASHBOARD (aparece após login)
+         ============================ -->
+    <div id="dashboard-content" hidden>
+
+      <!-- Métricas principais -->
+      <section class="grid-cards">
+
+        <article class="metric-card">
+          <p class="metric-label">Temperatura do ar</p>
+          <p class="metric-value">
+            <span id="m-temp-ar">—</span><span class="metric-unit">°C</span>
+          </p>
+          <p class="metric-sub" id="m-temp-ar-time">sem dados</p>
+        </article>
+
+        <article class="metric-card">
+          <p class="metric-label">Humidade do ar</p>
+          <p class="metric-value">
+            <span id="m-humidade-ar">—</span><span class="metric-unit">%</span>
+          </p>
+          <p class="metric-sub" id="m-humidade-ar-time">sem dados</p>
+        </article>
+
+        <article class="metric-card">
+          <p class="metric-label">Humidade do solo</p>
+          <p class="metric-value">
+            <span id="m-solo">—</span><span class="metric-unit">%</span>
+          </p>
+          <p class="metric-sub" id="m-solo-time">sem dados</p>
+        </article>
+
+        <article class="metric-card">
+          <p class="metric-label">Deteção de chuva</p>
+          <p class="metric-value">
+            <span id="m-chuva">—</span><span class="metric-unit">%</span>
+          </p>
+          <p class="metric-sub" id="m-chuva-time">sem dados</p>
+        </article>
+
+      </section>
+
+      <!-- Bomba + Alertas -->
+      <section class="grid-split">
+
+        <article class="card">
+          <div class="card-header">
+            <h2>Bomba de irrigação</h2>
+            <span class="badge" id="bomba-badge">—</span>
+          </div>
+
+          <p class="muted">Controlo rápido do atuador principal.</p>
+
+          <div class="actuator-row">
+            <button class="btn-primary" id="btn-bomba-on">Ligar</button>
+            <button class="btn-secondary" id="btn-bomba-off">Desligar</button>
+          </div>
+
+          <p class="muted small" id="bomba-meta">—</p>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h2>Alertas recentes</h2>
+          </div>
+
+          <ul class="alert-list" id="alert-list">
+            <li class="muted small">Sem alertas no momento.</li>
+          </ul>
+        </article>
+
+      </section>
+
+      <!-- Gráfico em tempo real -->
+      <section class="card" style="margin-top: 20px;">
+        <div class="card-header">
+          <h2>Evolução em tempo real</h2>
+          <span class="muted small">Últimas 20 leituras</span>
+        </div>
+
+        <div style="position:relative; height:260px; margin-top:12px;">
+          <canvas id="chart-realtime"></canvas>
+        </div>
+      </section>
+
+    </div>
+
+  </main>
+</div>
+
+<!-- Scripts -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="js/api.js"></script>
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

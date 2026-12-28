@@ -1,0 +1,13 @@
+{
+  "name": "agri-producer",
+  "version": "1.0.0",
+  "description": "Producer WoT (Eclipse Thingweb / node-wot) do sistema Agricultura Inteligente",
+  "main": "producer.js",
+  "scripts": {
+    "start": "node producer.js"
+  },
+  "dependencies": {
+    "@node-wot/core": "^0.8.16",
+    "@node-wot/binding-http": "^0.8.16"
+  }
+}

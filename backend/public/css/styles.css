@@ -1,0 +1,328 @@
+/* ============================================
+   Agricultura Inteligente — Dashboard
+   Paleta: terra, folha, céu nublado de manhã
+   ============================================ */
+
+/* 
+  Variáveis globais de cor, fontes e radius.
+  Permitem manter consistência visual e facilitar alterações.
+*/
+:root {
+  --soil-900:   #2b2117;      /* Castanho escuro (terra profunda) */
+  --soil-700:   #4a3a28;      /* Castanho médio */
+  --bark:       #6b5640;      /* Cor de casca de árvore */
+  --cream:      #f5f0e6;      /* Creme claro (fundo principal) */
+  --cream-dim:  #ece4d3;      /* Creme mais escuro (cartões e bordas) */
+  --leaf:       #4f7a3f;      /* Verde folha (destaques) */
+  --leaf-light: #c9dcb8;      /* Verde claro (badges e fundos suaves) */
+  --terracotta: #c2654a;      /* Laranja-terra (botões principais) */
+  --terracotta-dim: #a8543c;  /* Laranja mais escuro (hover) */
+  --sky:        #7a93a3;      /* Azul acinzentado (tons neutros) */
+  --warn:       #c2954a;      /* Amarelo-terra (avisos) */
+  --danger:     #b24338;      /* Vermelho-terra (erros) */
+  --ok:         #4f7a3f;      /* Verde (estado OK) */
+
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif; /* Títulos */
+  --font-body:    'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; /* Texto */
+  --font-mono:    'JetBrains Mono', 'Courier New', monospace; /* Dados técnicos */
+
+  --radius: 10px; /* Raio padrão para bordas arredondadas */
+}
+
+/* Fallback para a fonte Fraunces */
+@font-face {
+  font-family: 'Fraunces';
+  src: local('Georgia');
+}
+
+/* Reset básico para garantir consistência */
+* { box-sizing: border-box; }
+
+/* Estilos gerais do documento */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--cream);
+  color: var(--soil-900);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* Layout principal: sidebar + conteúdo */
+.app {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  min-height: 100vh;
+}
+
+/* ─────────────────────────────────────────────
+   SIDEBAR
+   ───────────────────────────────────────────── */
+
+.sidebar {
+  background: var(--soil-900);
+  color: var(--cream);
+  padding: 28px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+/* Marca do projeto */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-mark {
+  font-size: 28px;
+  color: var(--leaf-light);
+}
+
+.brand-title {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.brand-sub {
+  font-size: 0.75rem;
+  color: #b8ad9c;
+  margin: 2px 0 0;
+}
+
+/* Navegação lateral */
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.nav-item {
+  color: #d8cfc0;
+  text-decoration: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 0.92rem;
+  font-weight: 500;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.nav-item:hover { background: rgba(255,255,255,0.06); color: var(--cream); }
+.nav-item.active { background: var(--leaf); color: white; }
+
+/* Secção da sessão do utilizador */
+.session {
+  margin-top: auto;
+  border-top: 1px solid rgba(255,255,255,0.12);
+  padding-top: 18px;
+}
+
+.session-label {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #9c9080;
+  margin: 0 0 4px;
+}
+
+.session-user {
+  font-size: 0.88rem;
+  margin: 0 0 10px;
+  color: var(--cream);
+}
+
+/* Botão de logout */
+.btn-ghost {
+  background: none;
+  border: 1px solid rgba(255,255,255,0.25);
+  color: var(--cream);
+  padding: 7px 12px;
+  border-radius: 7px;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+.btn-ghost:hover { background: rgba(255,255,255,0.08); }
+
+/* ─────────────────────────────────────────────
+   MAIN CONTENT
+   ───────────────────────────────────────────── */
+
+.main {
+  padding: 36px 44px;
+  max-width: 1100px;
+}
+
+/* Topbar com título e estado do gateway */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 28px;
+}
+
+.topbar h1 {
+  font-family: var(--font-display);
+  font-size: 1.7rem;
+  margin: 0 0 4px;
+}
+
+.muted { color: var(--bark); }
+.muted.small { font-size: 0.82rem; margin-top: 10px; }
+
+/* Indicador de ligação */
+.topbar-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: var(--bark);
+}
+
+.dot {
+  width: 9px; height: 9px;
+  border-radius: 50%;
+  background: var(--warn);
+}
+.dot.ok { background: var(--ok); }
+.dot.error { background: var(--danger); }
+
+/* ─────────────────────────────────────────────
+   CARDS
+   ───────────────────────────────────────────── */
+
+.card {
+  background: white;
+  border: 1px solid var(--cream-dim);
+  border-radius: var(--radius);
+  padding: 24px;
+}
+
+.card h2 {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  margin: 0 0 6px;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ─────────────────────────────────────────────
+   LOGIN
+   ───────────────────────────────────────────── */
+
+.login-card { max-width: 420px; }
+
+.setup-box {
+  background: var(--cream-dim);
+  border-radius: 8px;
+  padding: 14px;
+  margin-top: 14px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.login-form input {
+  padding: 10px 12px;
+  border: 1px solid #d8cfc0;
+  border-radius: 7px;
+}
+
+.btn-primary {
+  background: var(--terracotta);
+  color: white;
+  border: none;
+  padding: 11px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.btn-primary:hover { background: var(--terracotta-dim); }
+
+/* ─────────────────────────────────────────────
+   MÉTRICAS (cartões dos sensores)
+   ───────────────────────────────────────────── */
+
+.grid-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.metric-card {
+  background: white;
+  border: 1px solid var(--cream-dim);
+  border-radius: var(--radius);
+  padding: 20px;
+}
+
+.metric-label {
+  font-size: 0.78rem;
+  color: var(--bark);
+  text-transform: uppercase;
+}
+
+.metric-value {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+/* ─────────────────────────────────────────────
+   BOMBA + ALERTAS
+   ───────────────────────────────────────────── */
+
+.grid-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.badge {
+  font-size: 0.74rem;
+  padding: 4px 10px;
+  border-radius: 20px;
+  background: var(--cream-dim);
+}
+.badge.on { background: var(--leaf-light); color: var(--leaf); }
+.badge.off { background: #efe9dd; }
+
+/* Lista de alertas */
+.alert-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* ─────────────────────────────────────────────
+   RESPONSIVO
+   ───────────────────────────────────────────── */
+
+@media (max-width: 880px) {
+  .app { grid-template-columns: 1fr; }
+  .sidebar { flex-direction: row; align-items: center; padding: 16px 20px; }
+  .nav { flex-direction: row; }
+  .session { display: none; }
+  .main { padding: 24px; }
+  .grid-cards { grid-template-columns: repeat(2, 1fr); }
+  .grid-split { grid-template-columns: 1fr; }
+}
+
+/* Reduz animações para utilizadores com preferências especiais */
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}

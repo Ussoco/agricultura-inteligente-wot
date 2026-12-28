@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Utilizadores — Agricultura Inteligente</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<div class="app">
+
+  <!-- ============================
+       BARRA LATERAL
+       ============================ -->
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-mark">⏃</span>
+      <div>
+        <p class="brand-title">Agricultura Inteligente</p>
+        <p class="brand-sub">Web das Coisas · IPBeja</p>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="index.html" class="nav-item">Painel</a>
+      <a href="historico.html" class="nav-item">Histórico</a>
+      <a href="controlo.html" class="nav-item">Controlo</a>
+      <a href="utilizadores.html" class="nav-item active">Utilizadores</a>
+    </nav>
+
+    <div class="session" id="session-box">
+      <p class="session-label">Sessão</p>
+      <p id="session-user" class="session-user">não autenticado</p>
+      <button id="btn-logout" class="btn-ghost" hidden>Terminar sessão</button>
+    </div>
+  </aside>
+
+  <!-- ============================
+       CONTEÚDO PRINCIPAL
+       ============================ -->
+  <main class="main">
+
+    <header class="topbar">
+      <div>
+        <h1>Gestão de utilizadores</h1>
+        <p class="muted">Cria contas para os colegas de grupo e consulta quem tem acesso</p>
+      </div>
+    </header>
+
+    <!-- Aviso se não autenticado ou não admin -->
+    <div id="aviso-permissao" class="card" hidden>
+      <p class="muted">Apenas administradores podem aceder a esta página.</p>
+    </div>
+
+    <!-- Conteúdo principal -->
+    <div id="conteudo-utilizadores" hidden>
+
+      <!-- ============================
+           FORMULÁRIO DE CRIAÇÃO DE UTILIZADOR
+           ============================ -->
+      <section class="card" style="margin-bottom: 20px;">
+        <h2>Criar novo utilizador</h2>
+
+        <form id="form-utilizador" class="login-form"
+              style="flex-direction: row; align-items: flex-end; flex-wrap: wrap; gap: 14px;">
+
+          <label style="min-width: 180px;">Nome
+            <input type="text" id="u-nome" required placeholder="Nome completo">
+          </label>
+
+          <label style="min-width: 200px;">Email
+            <input type="email" id="u-email" required placeholder="email@exemplo.pt">
+          </label>
+
+          <label style="min-width: 160px;">Palavra-passe
+            <input type="password" id="u-password" required placeholder="mínimo 6 caracteres">
+          </label>
+
+          <label style="min-width: 150px;">Papel
+            <select id="u-role">
+              <option value="viewer">Viewer (só consulta)</option>
+              <option value="operator">Operator (controla atuadores)</option>
+              <option value="admin">Admin (acesso total)</option>
+            </select>
+          </label>
+
+          <button type="submit" class="btn-primary" style="height: 42px;">Criar utilizador</button>
+        </form>
+
+        <p id="form-feedback" class="feedback"></p>
+      </section>
+
+      <!-- ============================
+           LISTA DE UTILIZADORES
+           ============================ -->
+      <section class="card">
+        <h2>Utilizadores existentes</h2>
+
+        <div style="overflow-x:auto; margin-top: 12px;">
+          <table style="width:100%; border-collapse: collapse; font-size: 0.88rem;">
+            <thead>
+              <tr style="text-align:left; border-bottom: 2px solid var(--cream-dim);">
+                <th style="padding:8px;">Nome</th>
+                <th style="padding:8px;">Email</th>
+                <th style="padding:8px;">Papel</th>
+                <th style="padding:8px;">Criado em</th>
+                <th style="padding:8px;">Ações</th>
+              </tr>
+            </thead>
+
+            <tbody id="tbody-utilizadores">
+              <tr><td colspan="5" class="muted" style="padding:14px;">A carregar...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </div>
+
+  </main>
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/utilizadores.js"></script>
+
+</body>
+</html>

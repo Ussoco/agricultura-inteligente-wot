@@ -1,0 +1,17 @@
+{
+  "name": "thing-directory",
+  "version": "1.0.0",
+  "description": "Thing Directory WoT para o projeto Agricultura Inteligente. Permite registo e descoberta de Thing Descriptions (TDs).",
+  "main": "directory.js",
+  "author": "Ussoco Nassalu Djassi",
+  "license": "MIT",
+
+  "scripts": {
+    "start": "node directory.js"
+  },
+
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}

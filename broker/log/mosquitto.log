@@ -1,0 +1,530 @@
+1784471532: mosquitto version 2.1.2 starting
+1784471532: Config loaded from /mosquitto/config/mosquitto.conf.
+1784471532: Bridge support available.
+1784471532: Persistence support available.
+1784471532: TLS support available.
+1784471532: TLS-PSK support available.
+1784471532: Websockets support available.
+1784471532: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784471532: mosquitto version 2.1.2 terminating
+1784471532: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784471533: mosquitto version 2.1.2 starting
+1784471533: Config loaded from /mosquitto/config/mosquitto.conf.
+1784471533: Bridge support available.
+1784471533: Persistence support available.
+1784471533: TLS support available.
+1784471533: TLS-PSK support available.
+1784471533: Websockets support available.
+1784471533: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784471533: mosquitto version 2.1.2 terminating
+1784471533: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784471534: mosquitto version 2.1.2 starting
+1784471534: Config loaded from /mosquitto/config/mosquitto.conf.
+1784471534: Bridge support available.
+1784471534: Persistence support available.
+1784471534: TLS support available.
+1784471534: TLS-PSK support available.
+1784471534: Websockets support available.
+1784471534: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784471534: mosquitto version 2.1.2 terminating
+1784471534: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784471535: mosquitto version 2.1.2 starting
+1784471535: Config loaded from /mosquitto/config/mosquitto.conf.
+1784471535: Bridge support available.
+1784471535: Persistence support available.
+1784471535: TLS support available.
+1784471535: TLS-PSK support available.
+1784471535: Websockets support available.
+1784471535: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784471535: mosquitto version 2.1.2 terminating
+1784471535: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784471536: mosquitto version 2.1.2 starting
+1784471536: Config loaded from /mosquitto/config/mosquitto.conf.
+1784471536: Bridge support available.
+1784471536: Persistence support available.
+1784471536: TLS support available.
+1784471536: TLS-PSK support available.
+1784471536: Websockets support available.
+1784471536: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784471536: mosquitto version 2.1.2 terminating
+1784471536: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784471538: mosquitto version 2.1.2 starting
+1784471538: Config loaded from /mosquitto/config/mosquitto.conf.
+1784471538: Bridge support available.
+1784471538: Persistence support available.
+1784471538: TLS support available.
+1784471538: TLS-PSK support available.
+1784471538: Websockets support available.
+1784471538: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784471538: mosquitto version 2.1.2 terminating
+1784471538: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784471541: mosquitto version 2.1.2 starting
+1784471541: Config loaded from /mosquitto/config/mosquitto.conf.
+1784471541: Bridge support available.
+1784471541: Persistence support available.
+1784471541: TLS support available.
+1784471541: TLS-PSK support available.
+1784471541: Websockets support available.
+1784471541: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784471541: mosquitto version 2.1.2 terminating
+1784471541: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784471548: mosquitto version 2.1.2 starting
+1784471548: Config loaded from /mosquitto/config/mosquitto.conf.
+1784471548: Bridge support available.
+1784471548: Persistence support available.
+1784471548: TLS support available.
+1784471548: TLS-PSK support available.
+1784471548: Websockets support available.
+1784471548: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784471548: mosquitto version 2.1.2 terminating
+1784471548: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784471562: mosquitto version 2.1.2 starting
+1784471562: Config loaded from /mosquitto/config/mosquitto.conf.
+1784471562: Bridge support available.
+1784471562: Persistence support available.
+1784471562: TLS support available.
+1784471562: TLS-PSK support available.
+1784471562: Websockets support available.
+1784471562: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784471562: mosquitto version 2.1.2 terminating
+1784471562: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784471588: mosquitto version 2.1.2 starting
+1784471588: Config loaded from /mosquitto/config/mosquitto.conf.
+1784471588: Bridge support available.
+1784471588: Persistence support available.
+1784471588: TLS support available.
+1784471588: TLS-PSK support available.
+1784471588: Websockets support available.
+1784471588: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784471588: mosquitto version 2.1.2 terminating
+1784471588: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784471640: mosquitto version 2.1.2 starting
+1784471640: Config loaded from /mosquitto/config/mosquitto.conf.
+1784471640: Bridge support available.
+1784471640: Persistence support available.
+1784471640: TLS support available.
+1784471640: TLS-PSK support available.
+1784471640: Websockets support available.
+1784471640: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784471640: mosquitto version 2.1.2 terminating
+1784471640: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784471700: mosquitto version 2.1.2 starting
+1784471700: Config loaded from /mosquitto/config/mosquitto.conf.
+1784471700: Bridge support available.
+1784471700: Persistence support available.
+1784471700: TLS support available.
+1784471700: TLS-PSK support available.
+1784471700: Websockets support available.
+1784471700: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784471700: mosquitto version 2.1.2 terminating
+1784471700: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784471761: mosquitto version 2.1.2 starting
+1784471761: Config loaded from /mosquitto/config/mosquitto.conf.
+1784471761: Bridge support available.
+1784471761: Persistence support available.
+1784471761: TLS support available.
+1784471761: TLS-PSK support available.
+1784471761: Websockets support available.
+1784471761: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784471761: mosquitto version 2.1.2 terminating
+1784471761: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784471821: mosquitto version 2.1.2 starting
+1784471821: Config loaded from /mosquitto/config/mosquitto.conf.
+1784471821: Bridge support available.
+1784471821: Persistence support available.
+1784471821: TLS support available.
+1784471821: TLS-PSK support available.
+1784471821: Websockets support available.
+1784471821: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784471821: mosquitto version 2.1.2 terminating
+1784471821: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784471882: mosquitto version 2.1.2 starting
+1784471882: Config loaded from /mosquitto/config/mosquitto.conf.
+1784471882: Bridge support available.
+1784471882: Persistence support available.
+1784471882: TLS support available.
+1784471882: TLS-PSK support available.
+1784471882: Websockets support available.
+1784471882: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784471882: mosquitto version 2.1.2 terminating
+1784471882: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784471942: mosquitto version 2.1.2 starting
+1784471942: Config loaded from /mosquitto/config/mosquitto.conf.
+1784471942: Bridge support available.
+1784471942: Persistence support available.
+1784471942: TLS support available.
+1784471942: TLS-PSK support available.
+1784471942: Websockets support available.
+1784471942: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784471942: mosquitto version 2.1.2 terminating
+1784471942: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784472003: mosquitto version 2.1.2 starting
+1784472003: Config loaded from /mosquitto/config/mosquitto.conf.
+1784472003: Bridge support available.
+1784472003: Persistence support available.
+1784472003: TLS support available.
+1784472003: TLS-PSK support available.
+1784472003: Websockets support available.
+1784472003: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784472003: mosquitto version 2.1.2 terminating
+1784472003: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784472063: mosquitto version 2.1.2 starting
+1784472063: Config loaded from /mosquitto/config/mosquitto.conf.
+1784472063: Bridge support available.
+1784472063: Persistence support available.
+1784472063: TLS support available.
+1784472063: TLS-PSK support available.
+1784472063: Websockets support available.
+1784472063: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784472063: mosquitto version 2.1.2 terminating
+1784472063: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784472125: mosquitto version 2.1.2 starting
+1784472125: Config loaded from /mosquitto/config/mosquitto.conf.
+1784472125: Bridge support available.
+1784472125: Persistence support available.
+1784472125: TLS support available.
+1784472125: TLS-PSK support available.
+1784472125: Websockets support available.
+1784472125: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784472125: mosquitto version 2.1.2 terminating
+1784472125: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784472185: mosquitto version 2.1.2 starting
+1784472185: Config loaded from /mosquitto/config/mosquitto.conf.
+1784472185: Bridge support available.
+1784472185: Persistence support available.
+1784472185: TLS support available.
+1784472185: TLS-PSK support available.
+1784472185: Websockets support available.
+1784472185: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784472185: mosquitto version 2.1.2 terminating
+1784472185: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784472246: mosquitto version 2.1.2 starting
+1784472246: Config loaded from /mosquitto/config/mosquitto.conf.
+1784472246: Bridge support available.
+1784472246: Persistence support available.
+1784472246: TLS support available.
+1784472246: TLS-PSK support available.
+1784472246: Websockets support available.
+1784472246: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784472246: mosquitto version 2.1.2 terminating
+1784472246: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784472307: mosquitto version 2.1.2 starting
+1784472307: Config loaded from /mosquitto/config/mosquitto.conf.
+1784472307: Bridge support available.
+1784472307: Persistence support available.
+1784472307: TLS support available.
+1784472307: TLS-PSK support available.
+1784472307: Websockets support available.
+1784472307: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784472307: mosquitto version 2.1.2 terminating
+1784472307: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784472367: mosquitto version 2.1.2 starting
+1784472367: Config loaded from /mosquitto/config/mosquitto.conf.
+1784472367: Bridge support available.
+1784472367: Persistence support available.
+1784472367: TLS support available.
+1784472367: TLS-PSK support available.
+1784472367: Websockets support available.
+1784472367: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784472367: mosquitto version 2.1.2 terminating
+1784472367: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784472428: mosquitto version 2.1.2 starting
+1784472428: Config loaded from /mosquitto/config/mosquitto.conf.
+1784472428: Bridge support available.
+1784472428: Persistence support available.
+1784472428: TLS support available.
+1784472428: TLS-PSK support available.
+1784472428: Websockets support available.
+1784472428: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784472428: mosquitto version 2.1.2 terminating
+1784472428: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784472488: mosquitto version 2.1.2 starting
+1784472488: Config loaded from /mosquitto/config/mosquitto.conf.
+1784472488: Bridge support available.
+1784472488: Persistence support available.
+1784472488: TLS support available.
+1784472488: TLS-PSK support available.
+1784472488: Websockets support available.
+1784472488: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784472488: mosquitto version 2.1.2 terminating
+1784472488: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784472549: mosquitto version 2.1.2 starting
+1784472549: Config loaded from /mosquitto/config/mosquitto.conf.
+1784472549: Bridge support available.
+1784472549: Persistence support available.
+1784472549: TLS support available.
+1784472549: TLS-PSK support available.
+1784472549: Websockets support available.
+1784472549: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784472549: mosquitto version 2.1.2 terminating
+1784472549: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784472609: mosquitto version 2.1.2 starting
+1784472609: Config loaded from /mosquitto/config/mosquitto.conf.
+1784472609: Bridge support available.
+1784472609: Persistence support available.
+1784472609: TLS support available.
+1784472609: TLS-PSK support available.
+1784472609: Websockets support available.
+1784472609: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784472609: mosquitto version 2.1.2 terminating
+1784472609: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784472670: mosquitto version 2.1.2 starting
+1784472670: Config loaded from /mosquitto/config/mosquitto.conf.
+1784472670: Bridge support available.
+1784472670: Persistence support available.
+1784472670: TLS support available.
+1784472670: TLS-PSK support available.
+1784472670: Websockets support available.
+1784472670: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784472670: mosquitto version 2.1.2 terminating
+1784472670: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784472730: mosquitto version 2.1.2 starting
+1784472730: Config loaded from /mosquitto/config/mosquitto.conf.
+1784472730: Bridge support available.
+1784472730: Persistence support available.
+1784472730: TLS support available.
+1784472730: TLS-PSK support available.
+1784472730: Websockets support available.
+1784472730: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784472730: mosquitto version 2.1.2 terminating
+1784472730: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784472791: mosquitto version 2.1.2 starting
+1784472791: Config loaded from /mosquitto/config/mosquitto.conf.
+1784472791: Bridge support available.
+1784472791: Persistence support available.
+1784472791: TLS support available.
+1784472791: TLS-PSK support available.
+1784472791: Websockets support available.
+1784472791: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784472791: mosquitto version 2.1.2 terminating
+1784472791: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784472851: mosquitto version 2.1.2 starting
+1784472851: Config loaded from /mosquitto/config/mosquitto.conf.
+1784472851: Bridge support available.
+1784472851: Persistence support available.
+1784472851: TLS support available.
+1784472851: TLS-PSK support available.
+1784472851: Websockets support available.
+1784472851: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784472851: mosquitto version 2.1.2 terminating
+1784472851: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784472912: mosquitto version 2.1.2 starting
+1784472912: Config loaded from /mosquitto/config/mosquitto.conf.
+1784472912: Bridge support available.
+1784472912: Persistence support available.
+1784472912: TLS support available.
+1784472912: TLS-PSK support available.
+1784472912: Websockets support available.
+1784472912: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784472912: mosquitto version 2.1.2 terminating
+1784472912: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784472973: mosquitto version 2.1.2 starting
+1784472973: Config loaded from /mosquitto/config/mosquitto.conf.
+1784472973: Bridge support available.
+1784472973: Persistence support available.
+1784472973: TLS support available.
+1784472973: TLS-PSK support available.
+1784472973: Websockets support available.
+1784472973: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784472973: mosquitto version 2.1.2 terminating
+1784472973: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784473033: mosquitto version 2.1.2 starting
+1784473033: Config loaded from /mosquitto/config/mosquitto.conf.
+1784473033: Bridge support available.
+1784473033: Persistence support available.
+1784473033: TLS support available.
+1784473033: TLS-PSK support available.
+1784473033: Websockets support available.
+1784473033: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784473033: mosquitto version 2.1.2 terminating
+1784473033: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784473094: mosquitto version 2.1.2 starting
+1784473094: Config loaded from /mosquitto/config/mosquitto.conf.
+1784473094: Bridge support available.
+1784473094: Persistence support available.
+1784473094: TLS support available.
+1784473094: TLS-PSK support available.
+1784473094: Websockets support available.
+1784473094: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784473094: mosquitto version 2.1.2 terminating
+1784473094: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784473154: mosquitto version 2.1.2 starting
+1784473154: Config loaded from /mosquitto/config/mosquitto.conf.
+1784473154: Bridge support available.
+1784473154: Persistence support available.
+1784473154: TLS support available.
+1784473154: TLS-PSK support available.
+1784473154: Websockets support available.
+1784473154: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784473154: mosquitto version 2.1.2 terminating
+1784473154: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784473215: mosquitto version 2.1.2 starting
+1784473215: Config loaded from /mosquitto/config/mosquitto.conf.
+1784473215: Bridge support available.
+1784473215: Persistence support available.
+1784473215: TLS support available.
+1784473215: TLS-PSK support available.
+1784473215: Websockets support available.
+1784473215: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784473215: mosquitto version 2.1.2 terminating
+1784473215: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784473275: mosquitto version 2.1.2 starting
+1784473275: Config loaded from /mosquitto/config/mosquitto.conf.
+1784473275: Bridge support available.
+1784473275: Persistence support available.
+1784473275: TLS support available.
+1784473275: TLS-PSK support available.
+1784473275: Websockets support available.
+1784473275: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784473275: mosquitto version 2.1.2 terminating
+1784473275: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784473336: mosquitto version 2.1.2 starting
+1784473336: Config loaded from /mosquitto/config/mosquitto.conf.
+1784473336: Bridge support available.
+1784473336: Persistence support available.
+1784473336: TLS support available.
+1784473336: TLS-PSK support available.
+1784473336: Websockets support available.
+1784473336: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784473336: mosquitto version 2.1.2 terminating
+1784473336: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784473396: mosquitto version 2.1.2 starting
+1784473396: Config loaded from /mosquitto/config/mosquitto.conf.
+1784473396: Bridge support available.
+1784473396: Persistence support available.
+1784473396: TLS support available.
+1784473396: TLS-PSK support available.
+1784473396: Websockets support available.
+1784473396: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784473396: mosquitto version 2.1.2 terminating
+1784473396: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784473456: mosquitto version 2.1.2 starting
+1784473456: Config loaded from /mosquitto/config/mosquitto.conf.
+1784473456: Bridge support available.
+1784473456: Persistence support available.
+1784473456: TLS support available.
+1784473456: TLS-PSK support available.
+1784473456: Websockets support available.
+1784473456: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784473456: mosquitto version 2.1.2 terminating
+1784473456: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784473517: mosquitto version 2.1.2 starting
+1784473517: Config loaded from /mosquitto/config/mosquitto.conf.
+1784473517: Bridge support available.
+1784473517: Persistence support available.
+1784473517: TLS support available.
+1784473517: TLS-PSK support available.
+1784473517: Websockets support available.
+1784473517: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784473517: mosquitto version 2.1.2 terminating
+1784473517: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784473577: mosquitto version 2.1.2 starting
+1784473577: Config loaded from /mosquitto/config/mosquitto.conf.
+1784473577: Bridge support available.
+1784473577: Persistence support available.
+1784473577: TLS support available.
+1784473577: TLS-PSK support available.
+1784473577: Websockets support available.
+1784473577: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784473577: mosquitto version 2.1.2 terminating
+1784473577: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784473638: mosquitto version 2.1.2 starting
+1784473638: Config loaded from /mosquitto/config/mosquitto.conf.
+1784473638: Bridge support available.
+1784473638: Persistence support available.
+1784473638: TLS support available.
+1784473638: TLS-PSK support available.
+1784473638: Websockets support available.
+1784473638: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784473638: mosquitto version 2.1.2 terminating
+1784473638: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784473698: mosquitto version 2.1.2 starting
+1784473698: Config loaded from /mosquitto/config/mosquitto.conf.
+1784473698: Bridge support available.
+1784473698: Persistence support available.
+1784473698: TLS support available.
+1784473698: TLS-PSK support available.
+1784473698: Websockets support available.
+1784473698: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784473698: mosquitto version 2.1.2 terminating
+1784473698: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784473759: mosquitto version 2.1.2 starting
+1784473759: Config loaded from /mosquitto/config/mosquitto.conf.
+1784473759: Bridge support available.
+1784473759: Persistence support available.
+1784473759: TLS support available.
+1784473759: TLS-PSK support available.
+1784473759: Websockets support available.
+1784473759: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784473759: mosquitto version 2.1.2 terminating
+1784473759: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784473819: mosquitto version 2.1.2 starting
+1784473819: Config loaded from /mosquitto/config/mosquitto.conf.
+1784473819: Bridge support available.
+1784473819: Persistence support available.
+1784473819: TLS support available.
+1784473819: TLS-PSK support available.
+1784473819: Websockets support available.
+1784473819: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784473819: mosquitto version 2.1.2 terminating
+1784473819: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784473880: mosquitto version 2.1.2 starting
+1784473880: Config loaded from /mosquitto/config/mosquitto.conf.
+1784473880: Bridge support available.
+1784473880: Persistence support available.
+1784473880: TLS support available.
+1784473880: TLS-PSK support available.
+1784473880: Websockets support available.
+1784473880: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784473880: mosquitto version 2.1.2 terminating
+1784473880: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784473940: mosquitto version 2.1.2 starting
+1784473940: Config loaded from /mosquitto/config/mosquitto.conf.
+1784473940: Bridge support available.
+1784473940: Persistence support available.
+1784473940: TLS support available.
+1784473940: TLS-PSK support available.
+1784473940: Websockets support available.
+1784473940: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784473940: mosquitto version 2.1.2 terminating
+1784473940: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784474001: mosquitto version 2.1.2 starting
+1784474001: Config loaded from /mosquitto/config/mosquitto.conf.
+1784474001: Bridge support available.
+1784474001: Persistence support available.
+1784474001: TLS support available.
+1784474001: TLS-PSK support available.
+1784474001: Websockets support available.
+1784474001: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784474001: mosquitto version 2.1.2 terminating
+1784474001: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784474061: mosquitto version 2.1.2 starting
+1784474061: Config loaded from /mosquitto/config/mosquitto.conf.
+1784474061: Bridge support available.
+1784474061: Persistence support available.
+1784474061: TLS support available.
+1784474061: TLS-PSK support available.
+1784474061: Websockets support available.
+1784474061: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784474061: mosquitto version 2.1.2 terminating
+1784474061: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784474122: mosquitto version 2.1.2 starting
+1784474122: Config loaded from /mosquitto/config/mosquitto.conf.
+1784474122: Bridge support available.
+1784474122: Persistence support available.
+1784474122: TLS support available.
+1784474122: TLS-PSK support available.
+1784474122: Websockets support available.
+1784474122: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784474122: mosquitto version 2.1.2 terminating
+1784474122: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1784474182: mosquitto version 2.1.2 starting
+1784474182: Config loaded from /mosquitto/config/mosquitto.conf.
+1784474182: Bridge support available.
+1784474182: Persistence support available.
+1784474182: TLS support available.
+1784474182: TLS-PSK support available.
+1784474182: Websockets support available.
+1784474182: password-file: Error: Unable to open pwfile "/mosquitto/config/passwd".
+1784474182: mosquitto version 2.1.2 terminating
+1784474182: Saving in-memory database to /mosquitto/data//mosquitto.db.

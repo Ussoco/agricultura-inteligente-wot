@@ -1,0 +1,97 @@
+{
+  "@context": [
+    "https://www.w3.org/2022/wot/td/v1.1",
+    { "saref": "https://saref.etsi.org/core/" }
+  ],
+
+  "@type": ["Thing", "saref:Actuator"],
+  "id": "urn:dev:wot:agri:atuador-bomba-01",
+  "title": "Atuador de Irrigação",
+  "description": "Controlador da bomba de irrigação da estação agrícola inteligente.",
+
+  "security": ["nosec_sc"],
+  "securityDefinitions": {
+    "nosec_sc": { "scheme": "nosec" }
+  },
+
+  "base": "http://producer:3001",
+
+  "properties": {
+    "estadoBomba": {
+      "title": "Estado da Bomba",
+      "description": "Indica se a bomba está ligada ou desligada.",
+      "type": "string",
+      "enum": ["on", "off"],
+      "readOnly": true,
+      "forms": [
+        {
+          "href": "http://backend:3000/api/atuadores/bomba",
+          "contentType": "application/json",
+          "op": ["readproperty"]
+        }
+      ]
+    },
+    "modoBomba": {
+      "title": "Modo da Bomba",
+      "description": "Modo de operação da bomba: manual ou automático.",
+      "type": "string",
+      "enum": ["manual", "auto"],
+      "readOnly": true,
+      "forms": [
+        {
+          "href": "http://backend:3000/api/atuadores/bomba",
+          "contentType": "application/json",
+          "op": ["readproperty"]
+        }
+      ]
+    }
+  },
+
+  "actions": {
+    "ligarBomba": {
+      "title": "Ligar Bomba",
+      "description": "Liga a bomba de irrigação.",
+      "input": { "type": "string" },
+      "forms": [
+        {
+          "href": "http://backend:3000/api/atuadores/bomba",
+          "contentType": "application/json",
+          "op": ["invokeaction"]
+        }
+      ]
+    },
+    "desligarBomba": {
+      "title": "Desligar Bomba",
+      "description": "Desliga a bomba de irrigação.",
+      "input": { "type": "string" },
+      "forms": [
+        {
+          "href": "http://backend:3000/api/atuadores/bomba",
+          "contentType": "application/json",
+          "op": ["invokeaction"]
+        }
+      ]
+    }
+  },
+
+  "events": {
+    "bombaAlterada": {
+      "title": "Alteração do Estado da Bomba",
+      "description": "Evento emitido quando a bomba muda de estado.",
+      "data": {
+        "type": "object",
+        "properties": {
+          "estado": { "type": "string" },
+          "timestamp": { "type": "string" }
+        }
+      },
+      "forms": [
+        {
+          "href": "http://backend:3000/api/atuadores/eventos/stream",
+          "subprotocol": "sse",
+          "op": ["subscribeevent"]
+        }
+      ]
+    }
+  }
+}
